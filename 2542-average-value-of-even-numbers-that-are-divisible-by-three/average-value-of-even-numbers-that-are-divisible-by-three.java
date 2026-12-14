@@ -1,7 +1,6 @@
 class Solution {
     public int averageValue(int[] nums) {
         int sum=0,count=0;
-        int result;
         for(int i=0;i<nums.length;i++){
             if(nums[i]%6==0){
                 sum+=nums[i];
@@ -11,7 +10,6 @@ class Solution {
         if(count==0){
             return 0;
         }
-        result=sum/count;
-        return result;
+        return count==0? 0 : sum/count;
     }
 }
