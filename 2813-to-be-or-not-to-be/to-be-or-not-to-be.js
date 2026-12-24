@@ -4,19 +4,17 @@
  */
 var expect = function(val) {
     return{
-        toBe:function(otherVal){
-            if(val===otherVal){
+        toBe:function(v){
+            if(val===v){
                 return true;
-            }else{
-                throw new Error("Not Equal");
             }
+            throw new Error("Not Equal");
         },
-        notToBe:function(otherVal){
-            if(val!==otherVal){
+        notToBe:function(v){
+            if(val!==v){
                 return true;
-            }else{
-                throw new Error("Equal");
             }
+            throw new Error("Equal");
         }
     };
 };
