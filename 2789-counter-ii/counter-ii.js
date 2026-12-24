@@ -3,20 +3,13 @@
  * @return { increment: Function, decrement: Function, reset: Function }
  */
 var createCounter = function(init) {
-    var n=init;
-  return{
-    increment:function(){
-        return ++n;
-    },
-    decrement:function(){
-        return --n;
-    },
-    reset:function(){
-        n=init;
-        return n;
-    }
-
-  };  
+    
+    let counter=init;
+    return{
+        increment: ()=> ++counter,
+        decrement: ()=> --counter,
+        reset:()=>counter=init
+    };
 };
 
 /**
